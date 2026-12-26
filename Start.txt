@@ -4,3 +4,4 @@ Complete Leetcode questions
 
 #3 #4 # 354
 #576 #152
+#562 # 71
